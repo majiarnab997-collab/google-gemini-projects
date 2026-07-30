@@ -4,13 +4,18 @@ A collection of beginner-to-intermediate Python projects built using the Google 
 
 ## 🚀 Projects Included
 
+### Module 1 – Basic Gemini API Projects
+
 - 🌐 Language Translator
-- 🌍 Multi-Language Translator Assistant
 - ❓ Question Generator
-- 📝 Question Generator Assistant (MCQs, Short Answer, Interview)
 - 📚 Study Assistant
-- 🎭 Persona-Based Study Assistant
 - ✍️ Tone Modifier
+
+### Module 2 – Advanced Gemini API Projects
+
+- 🌍 Multi-Language Translator Assistant
+- 📝 Multi-Type Question Generator
+- 🎭 Persona-Based Study Assistant
 - 🎨 Persona-Based Tone Modifier Assistant
 
 ## 📌 Features
@@ -35,23 +40,27 @@ A collection of beginner-to-intermediate Python projects built using the Google 
 
 ## 📂 Project Structure
 
-```
+```text
 google-gemini-projects/
 │
-├── language_translator.py
-├── multi_language_translator.py
-├── question_generator.py
-├── question_generator_assistant.py
-├── study_assistant.py
-├── persona_based_study_assistant.py
-├── tone_modifier.py
-├── persona_based_tone_modifier.py
-├── requirements.txt
+├── module1/
+│   ├── Language_Translator.py
+│   ├── Question_Generator.py
+│   ├── Study_Assistant.py
+│   └── Tone_Modifier.py
+│
+├── module2/
+│   ├── Multi_Language_Translator.py
+│   ├── Multi_Type_Question_Generator.py
+│   ├── Persona_Based_Study_Assistant.py
+│   └── Persona_Based_Tone_Modifier.py
+│
 ├── .gitignore
+├── LICENSE
 ├── README.md
+├── requirements.txt
 └── .env (not included)
 ```
-
 ## ⚙️ Installation
 
 Clone the repository:
